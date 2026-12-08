@@ -139,13 +139,19 @@ Check the following
 ### Output:
 
 
-<img width="1917" height="1198" alt="exp8(1)" src="https://github.com/user-attachments/assets/f934536b-e649-4058-a8cb-b4532de642ca" />
+
+
+<img width="1490" height="862" alt="image" src="https://github.com/user-attachments/assets/879f8576-f96a-494a-93e9-07715149e67e" />
+
+<img width="1533" height="862" alt="image" src="https://github.com/user-attachments/assets/fd69658b-70ef-49f3-9f78-f0c854e6c5ad" />
+
+
+<img width="1512" height="862" alt="image" src="https://github.com/user-attachments/assets/fe0b05e9-784c-465c-988e-09befddcc222" />
 
 
 
 
 
-<img width="1917" height="1198" alt="exp8(2)" src="https://github.com/user-attachments/assets/0f0cb90a-74a3-4663-86f4-9a107395d8d7" />
 
 
 ### Result:
