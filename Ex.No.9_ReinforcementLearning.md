@@ -157,7 +157,10 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
-### Output:
+
+
+
+Output:
 
 <img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/921bc121-e8ac-4e79-b205-e2d53a9a8b18" />
 
@@ -171,5 +174,5 @@ behaviors:
 
 
 
-### Result:
+Result:
 Thus the AI character was trained using reinforcement learning.
