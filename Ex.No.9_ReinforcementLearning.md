@@ -3,6 +3,12 @@
 ### REGISTER NUMBER : 
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
+
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/435e2434-bd48-402e-9c5b-01d3524b8055" />
+
+
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/c92ed2a0-c4d8-4c62-a863-3fa73b7d3eb3" />
+
 ### Installation Required 
 ```
 1.Check sytem have python 3.10.0  ( if any higher version then uninstall and install python3.10.0)
@@ -161,13 +167,6 @@ behaviors:
 
 
 Output:
-
-<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/921bc121-e8ac-4e79-b205-e2d53a9a8b18" />
-
-
-
-<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/d201512f-2e79-49a0-94c2-7138c5c6f176" />
-
 
 
 
