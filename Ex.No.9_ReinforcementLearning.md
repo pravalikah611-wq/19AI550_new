@@ -159,7 +159,11 @@ behaviors:
     summary_freq: 10000
 ### Output:
 
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/921bc121-e8ac-4e79-b205-e2d53a9a8b18" />
 
+
+
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/d201512f-2e79-49a0-94c2-7138c5c6f176" />
 
 
 
